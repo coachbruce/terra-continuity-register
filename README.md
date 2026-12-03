@@ -1,2 +1,19 @@
 # terra-continuity-register
-Reproducible smart-contract control-surface inventory, bytecode digest register, and frontend-independent CLI continuity runbook for Terra (phoenix-1)
+
+Reproducible smart-contract control-surface inventory, bytecode digest register, and frontend-independent CLI continuity runbook for Terra (`phoenix-1`).
+
+## Key Findings at Block `24,035,326` (`2026-12-03`)
+- **`84`** deployed `phoenix-1` contracts audited across liquid staking hubs, voting-escrow/vAMP gauges, foundation/subDAO treasuries, liquidity gauges, and DeFi applications.
+- **`64` of `84` (`76.2%`)** carry a verified single-key `secp256k1` CosmWasm migrate `admin` (note: off-chain MPC/TSS custody, if any, produces a standard `secp256k1` signature and is indistinguishable from a single-person wallet on-chain).
+- **`21`** expose a verified single-key `secp256k1` operational owner (`config.owner` or `cw_ownable` `ownership.owner`).
+
+## Contents
+- **[`REGISTRY.md`](./REGISTRY.md)** — Human-readable control-surface table across all `84` contracts.
+- **[`registry/contracts.json`](./registry/contracts.json)** — Machine-readable inventory (`address`, `code_id`, `wasm_sha256`, `wasm_admin`, `min_keys_to_migrate`, `config_owner`, `published_checksum_entry`).
+- **[`RUNBOOK.md`](./RUNBOOK.md)** — Direct `terrad` CLI & `curl` procedures to query balances, unbond/withdraw from `ampLUNA` and `bLUNA` hubs without any website, fetch on-chain `.wasm` binaries by `code_id`, and prepare `MsgUpdateAdmin` and `transfer_ownership` / `cw_ownable` continuity handovers.
+- **[`scripts/verify_registry.py`](./scripts/verify_registry.py)** — Zero-dependency parallel Python 3 verifier (`python3 scripts/verify_registry.py`) that re-verifies every contract's `code_id`, `wasm_sha256`, `wasm_admin`, `secp256k1` pubkey type, and operational owner (`config.owner` / `cw_ownable`) against any `phoenix-1` LCD node.
+
+## Non-Affiliation Notice
+Independent community governance research; not affiliated with, endorsed by, or operated on behalf of Terraform Labs, Phoenix Foundation, Phoenix Directive, ERIS Protocol, Backbone Labs, Astroport, or DAO DAO. All protocol names and contract labels are used strictly for nominative identification of public smart contracts on Terra (`phoenix-1`).
+
+See [`DISCLOSURE.md`](./DISCLOSURE.md) and [`CORRECTIONS.md`](./CORRECTIONS.md). Licensed under MIT.
