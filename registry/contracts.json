@@ -344,7 +344,7 @@
       "wasm_admin": null,
       "wasm_admin_type": "immutable",
       "wasm_admin_detail": "No wasm admin (immutable)",
-      "min_keys_to_migrate": 0,
+      "min_keys_to_migrate": null,
       "config_owner": null,
       "config_owner_type": null,
       "min_keys_config_owner": null,
@@ -449,7 +449,7 @@
       "wasm_admin": null,
       "wasm_admin_type": "immutable",
       "wasm_admin_detail": "No wasm admin (immutable)",
-      "min_keys_to_migrate": 0,
+      "min_keys_to_migrate": null,
       "config_owner": null,
       "config_owner_type": null,
       "min_keys_config_owner": null,
@@ -543,8 +543,8 @@
       "config_owner": "terra1kefa2zgjn45ctj32d3tje5jdwus7px6n2klgzl",
       "config_owner_type": "single_key_secp256k1",
       "min_keys_config_owner": 1,
-      "published_checksum_entry": null,
-      "in_eris_code_scope": false
+      "published_checksum_entry": "eris_gov_voting_escrow.wasm",
+      "in_eris_code_scope": true
     },
     {
       "address": "terra1ep7rzvxfw3nz7lfj0ux2emam37wx60jkrlmvkzn2t3cqkxt0uzkq8gann8",

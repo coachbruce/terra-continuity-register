@@ -7,7 +7,7 @@
 - **CW3 / Governance Contract Wasm Migrate Admins:** `4`
 - **Immutable (`admin: null`):** `2`
 - **Contracts Exposing Single-Key Operational Owner (`config.owner` / `cw_ownable`):** `21`
-- **Matched in `erisprotocol/contracts-terra` `artifacts/checksums.txt`:** `1` (`eris_ampz.wasm`)
+- **Matched in `erisprotocol/contracts-terra` `artifacts/checksums.txt` (`ad7c0cfd9067`):** `2` (`eris_ampz.wasm` at `code_id 3801`, `eris_gov_voting_escrow.wasm` at `code_id 4090`; note this establishes published-artifact digest equality, not an independent source rebuild)
 
 ## Contract Control-Surface Table
 
@@ -35,20 +35,20 @@
 | `Eris Fee Collector` | `terra174atr959egpkxjnszzghml29e34drymq40p3ls9dmrsvum8ca3uq9ulvvn` | `2037` | `ee219cbb8effbadc…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | Not in 5-entry `checksums.txt` |
 | `boneLuna` | `terra17aj4ty4sz4yhgm08na8drc0v03v2jwr3waxcqrwhajj729zhl7zqnpc0ml` | `88` | `f9bb961bc525c0fa…` | Contract (Backbone Labs Gravedigger Msig) | — | — | N/A (separate protocol repo) |
 | `ERIS Oracle` | `terra17jmtlvhhajv7u5zv38tpgghe4uhynsk2e5jsqy6k6jv5pavwgfgqkr7cv3` | `1486` | `da241ded19f8f58d…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | Not in 5-entry `checksums.txt` |
-| `apollo-safe-create-cw3` | `terra1865jh4k8783l7jewnjhfmjc0hnu69yl5ve092xyqc4zekdqt44ss8phq83` | `9` | `08f742a5937222b1…` | No wasm admin (immutable) | 0 | — | N/A (separate protocol repo) |
+| `apollo-safe-create-cw3` | `terra1865jh4k8783l7jewnjhfmjc0hnu69yl5ve092xyqc4zekdqt44ss8phq83` | `9` | `08f742a5937222b1…` | No wasm admin (immutable) | — | — | N/A (separate protocol repo) |
 | `Eris CAPA Staking Hub` | `terra186rpfczl7l2kugdsqqedegl4es4hp624phfc7ddy8my02a4e8lgq5rlx7y` | `3418` | `2a5a16132f00a22f…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | Not in 5-entry `checksums.txt` |
 | `DAO DAO DAO (1790091863192)` | `terra19gzq28ktdwsvkqzrr02u705a07hjwqmxse76552x7azxuwsej4nsm200yj` | `3594` | `5d078fc9aec04df1…` | DAO (Astroport - Contributors) | 2 | — | N/A (separate protocol repo) |
 | `phoenix_axelar_recovery` | `terra19v058dytxxwdwada9zla0v7my9kjr5z4dtqp9efzn96q79uxdersl7wy9g` | `3347` | `65caae5710378845…` | Single-key account (secp256k1 pubkey verified) | 1 | — | N/A (separate protocol repo) |
 | `util_global_config` | `terra1af3xzx9qg9fgarjtk6zh7042v5gq6kph5wuc8zurqw53enra29xssktdnp` | `4006` | `a494c0e156758db8…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | N/A (separate protocol repo) |
 | `vAMP ampLUNA Gauge` | `terra1aumv9uyv2ltf8upsf88338ctf922q439a0v2tpss5s2j9g0j8zzsrtq9t2` | `1163` | `d78c7da5a03cca2d…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | Not in 5-entry `checksums.txt` |
 | `ve3-asset-staking` | `terra1awq6t7jfakg9wfjn40fk3wzwmd57mvrqtt3a39z9rmet7wdjj3ysgw3lpa` | `4038` | `814ad478aa883d23…` | Single-key account (secp256k1 pubkey verified) | 1 | — | N/A (separate protocol repo) |
-| `apollo-safe-create-cw3` | `terra1cddmq5gaej45j8dh87c8sksrw3acdj6jsdzdyf2gz6jsjwr6r8uqz93pwl` | `9` | `08f742a5937222b1…` | No wasm admin (immutable) | 0 | — | N/A (separate protocol repo) |
+| `apollo-safe-create-cw3` | `terra1cddmq5gaej45j8dh87c8sksrw3acdj6jsdzdyf2gz6jsjwr6r8uqz93pwl` | `9` | `08f742a5937222b1…` | No wasm admin (immutable) | — | — | N/A (separate protocol repo) |
 | `Generator Proxy to LION DAO` | `terra1chdtp8z4wcu3g3g2qqdame8a5jjt0jvnajgux54h5udgp3gx6dqs5ylcxh` | `187` | `a5b5ec6a61b6b7dc…` | Contract (Astroport Assembly) | — | — | N/A (separate protocol repo) |
 | `ERIS MOAR Hub` | `terra1dndhtdr2v7ca8rrn67chlqw3cl3xhm3m2uxls62vghcg3fsh5tpss5xmcu` | `2791` | `afacbc7909ff727a…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | Not in 5-entry `checksums.txt` |
 | `ampluna-12` | `terra1dr7mv4w6chznedhp7uw6ntz9zjj4hxcdga2lmenlfuj35vmwpf0qhnzm5p` | `3677` | `f06c1eaf363f4195…` | Single-key account (secp256k1 pubkey verified) | 1 | — | Not in 5-entry `checksums.txt` |
 | `Generator Proxy to Capapult SOLID-ampLUNA` | `terra1e3srjnr73vjpycfd0vdfnj6kmuas4mf947ux6zl9enl26580l76s9jzm74` | `187` | `a5b5ec6a61b6b7dc…` | Single-key account (secp256k1 pubkey verified) | 1 | — | N/A (separate protocol repo) |
 | `Eris Liquid Staking Token` | `terra1ecgazyd0waaj3g7l9cmy5gulhxkps2gmxu9ghducvuypjq68mq2s5lvsct` | `12` | `2515a4c5ee20b0c8…` | Contract (apollo-safe-create-cw3) | — | — | Not in 5-entry `checksums.txt` |
-| `Vote-escrowed ampLUNA` | `terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz` | `4090` | `dcb364441171cbf1…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | N/A (separate protocol repo) |
+| `Vote-escrowed ampLUNA` | `terra1ep7exp42jjtwgjly36y4vgylz82fplnjwpkz95wljzwfald8zwwqggsdzz` | `4090` | `dcb364441171cbf1…` | Single-key account (secp256k1 pubkey verified) | 1 | `terra1kefa2z…` (single_key_secp256k1) | Matched (`eris_gov_voting_escrow.wasm`) |
 | `Capapult SOLID-ampLUNA LP Staking` | `terra1ep7rzvxfw3nz7lfj0ux2emam37wx60jkrlmvkzn2t3cqkxt0uzkq8gann8` | `180` | `626fc6baedb28534…` | Single-key account (secp256k1 pubkey verified) | 1 | — | N/A (separate protocol repo) |
 | `Note Terra-Migaloo` | `terra1euhckzh8rs2sk5gc7z0t472fz7cmxt6wnwgl784t5npggwsmxemqq43uf7` | `1485` | `7ac7947912f11de3…` | Single-key account (secp256k1 pubkey verified) | 1 | — | N/A (separate protocol repo) |
 | `LION DAO LP Staking` | `terra1ffeg5l5wnggpzw6k8wlmcsgsv47v0n4mqu60xwq32cm4jmq47sqq8ksnyk` | `180` | `626fc6baedb28534…` | Single-key account (secp256k1 pubkey verified) | 1 | — | N/A (separate protocol repo) |
